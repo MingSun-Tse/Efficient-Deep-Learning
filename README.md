@@ -893,6 +893,7 @@ For LTH and other _Pruning at Initialization_ papers, please refer to [Awesome-P
 
 ## Related Repos and Websites
 
+-   [Awesome-Tensor-Decomposition](https://github.com/pvti/Awesome-Tensor-Decomposition)
 -   [Awesome-NAS](https://github.com/D-X-Y/Awesome-NAS)
 -   [Awesome-Pruning](https://github.com/he-y/Awesome-Pruning)
 -   [Awesome-Knowledge-Distillation](https://github.com/FLHonker/Awesome-Knowledge-Distillation)
