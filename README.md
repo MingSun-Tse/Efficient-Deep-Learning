@@ -814,6 +814,10 @@ For LTH and other _Pruning at Initialization_ papers, please refer to [Awesome-P
 -   2022-ECCV-[R2L: Distilling Neural Radiance Field to Neural Light Field for Efficient Novel View Synthesis](https://arxiv.org/abs/2203.17261) [Code](https://github.com/snap-research/R2L)
 -   2022-NIPS-[An Analytical Theory of Curriculum Learning in Teacher-Student Networks](https://openreview.net/forum?id=4d_tnQ_agHI)
 
+#### 2026
+
+-   2026-JMLR-[Knowledge Cascade: Reverse Knowledge Distillation on Nonparametric Multivariate Functional Estimation](https://jmlr.org/papers/v27/23-0359.html) [[Code](https://github.com/LuyangFang/KCas)]
+
 ## Papers [AutoML (NAS etc.)]
 
 -   2016.11-[Neural architecture search with reinforcement learning](https://arxiv.org/abs/1611.01578)
